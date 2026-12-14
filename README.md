@@ -14,6 +14,10 @@ A **community-curated directory** of open-source tools, demos, and apps built wi
 
 ## 🧭 Start here (pick your quest)
 
+### 💡 I'm looking to be inspired
+1. 👀👇👇👇👀
+2. Take a look at a few [basic starter kits here](https://investec-developer-community.github.io/investec-developer-starter-kits/)
+
 ### 🚀 I’ve built something — I want it featured
 1. Submit your project via the **Build Submission Form**  
    👉 [Submit a build](../../issues/new?template=build-submission.yml)
